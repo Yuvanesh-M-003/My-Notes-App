@@ -1,0 +1,17 @@
+{
+  "name": "My Notes — Value Tracker",
+  "short_name": "My Notes",
+  "description": "Structured notes with per-amount timestamps and history.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
